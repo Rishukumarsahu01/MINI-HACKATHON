@@ -1,0 +1,32 @@
+# Program data (personal test transactions)
+expenses.csv
+
+# Compiled binaries
+expense_tracker
+expense_tracker.exe
+a.out
+*.exe
+*.out
+
+# Object files and libraries
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+
+# Debug files
+*.dSYM/
+*.pdb
+*.ilk
+core
+
+# Editor and IDE folders
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
